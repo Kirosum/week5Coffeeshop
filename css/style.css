@@ -1,0 +1,154 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+     font-family: "Oswald", sans-serif;
+     text-align: center;
+}
+
+.intro-image {
+    background-attachment: fixed;
+    background-image: url('../img/image1.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 600px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.intro-image__link a {
+    background-color: #ddd5cdd2;
+    border: 2px solid #ddd5cdd2;
+    color: #383336;
+    display: inline-block;
+    font-size: 3rem;
+    padding: 1rem;
+    text-decoration: none;
+    text-transform: uppercase;
+    transition: all 1s ease-in-out;
+}
+
+.intro-image__link a:hover {
+    transform: scale(1.2);
+}
+
+.intro-text{
+    background-color: rgb(160, 139, 111);
+    color:#ddd5cdd2 ;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 250px;
+    padding: 0 10rem;
+}
+.intro-text__textbook h3 {
+    font-size: 2rem;
+    text-transform: uppercase;
+    margin-bottom: 1rem;
+}
+.quality-image{
+    background-attachment: fixed;
+    background-image: url(../img/image3.jpg);
+    background-size: cover;
+    background-position: bottom;
+    height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.quality-image__link{
+    background-color: #ddd5cd67;
+    border: 2px solid #ddd5cdd2;
+    color: #000000;
+    display: inline-block;
+    font-size: 3rem;
+    padding: 1rem;
+    text-decoration: none;
+    text-transform: uppercase;
+    transition: all 1s ease-in-out;
+}
+.quality-image__link a:hover{
+    transform: scale(1.2);
+}
+.quality-text{
+    background-color: rgb(160, 139, 111);
+    color:#ddd5cdd2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 250px;
+    padding: 0 10rem;
+}
+.quality-text__textbox h3{
+    font-size: 2rem;
+    text-transform: uppercase;
+    margin-bottom: 1rem;
+}
+.footer{
+    background-color: #b1a59a67;
+    color:rgb(73, 68, 61) ;
+    height: 150px;
+    padding-top: 1.25rem;
+    padding-top: 1.5rem;
+}
+.footer ul li{
+    display: inline-block;
+    margin: 0.5rem;
+
+}
+.footer ul li a{
+    color:#00000067 ;
+    text-decoration: none;
+}
+.footer ul li a:hover{
+    color:#000000;
+    display: inline-block;
+    transform: scale(1.2);
+}
+.origin-image{
+    background-attachment: fixed;
+    background-image: url('../img/image2.jpg'); /* vali uus pilt */
+    background-size: cover;
+    background-position: center;
+    height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.origin-image__link a{
+    background-color: #ddd5cdd2;
+    border: 2px solid #ddd5cdd2;
+    color: #383336;
+    display: inline-block;
+    font-size: 3rem;
+    padding: 1rem;
+    text-decoration: none;
+    text-transform: uppercase;
+    transition: all 1s ease-in-out;
+}
+
+.origin-image__link a:hover{
+    transform: scale(1.2);
+}
+
+.origin-text{
+    background-color: #6f4e37;
+    color:#ddd5cdd2 ;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 250px;
+    padding: 0 10rem;
+}
+
+.origin-text__textbox h3{
+    font-size: 2rem;
+    text-transform: uppercase;
+    margin-bottom: 1rem;
+}
